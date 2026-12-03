@@ -1,0 +1,33 @@
+/* Wayond Plus design tokens (Brand Bible v0.1) */
+:root {
+  --gold: #FFCD01;
+  --gold-accent: #FFC118;
+  --gold-hi: #FFE680;
+  --gold-lo: #E0A800;
+  --gold-grad: linear-gradient(180deg, #FFE680 0%, #FFCD01 55%, #E0A800 100%);
+  --black: #000000;
+  --ink-0d: #0D0D0D;
+  --ink-14: #141414;
+  --ink-1c: #1C1C1C;
+  --ink-2a: #2A2A2A;
+  --ink-33: #333333;
+  --grey-66: #666666;
+  --grey-88: #888888;
+  --white: #FFFFFF;
+  --w85: rgba(255,255,255,.85);
+  --w70: rgba(255,255,255,.7);
+  --w60: rgba(255,255,255,.6);
+  --w50: rgba(255,255,255,.5);
+  --w38: rgba(255,255,255,.38);
+  --w15: rgba(255,255,255,.15);
+  --w10: rgba(255,255,255,.1);
+  --w06: rgba(255,255,255,.06);
+  --line: rgba(255,255,255,.09);
+  --glass-fill: linear-gradient(135deg, rgba(255,255,255,.11) 0%, rgba(255,255,255,.03) 45%, rgba(255,255,255,.05) 100%), rgba(10,10,10,.45);
+  --glass-border: rgba(255,255,255,.18);
+  --glass-blur: 48px;
+  --ease-out: cubic-bezier(.33, 1, .68, 1);
+  --ease-back: cubic-bezier(.34, 1.4, .64, 1);
+  --r-sm: 10px; --r-md: 16px; --r-lg: 28px; --r-pill: 999px;
+  color-scheme: dark;
+}
